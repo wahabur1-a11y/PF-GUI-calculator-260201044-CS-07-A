@@ -23,9 +23,8 @@ Programming Fundamentals (PF)
 - Clickable GUI buttons
 - Live display
 
-## Files
-- `calc.cpp` - Calculator
-- `calc2.cpp` - Final improved version
+## File
+- `calc2.cpp` -
 
 ## How to Run
 
